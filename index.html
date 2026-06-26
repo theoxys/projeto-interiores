@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto de Interiores - Especificações</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: white; padding: 20px; color: #000; }
+        h1 { text-align: center; margin-bottom: 40px; font-size: 32px; }
+        h2 { margin: 40px 0 20px 0; font-size: 24px; border-bottom: 2px solid #000; padding-bottom: 10px; }
+        h3 { margin: 30px 0 20px 0; font-size: 18px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .section { margin-bottom: 50px; }
+        .items-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 30px; align-items: stretch; }
+        .item-card { border: 1px solid #ccc; padding: 20px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+        .item-image { width: 100%; height: 240px; object-fit: contain; margin-bottom: 15px; }
+        .item-name { font-weight: bold; font-size: 16px; margin-bottom: 10px; }
+        .item-model { font-size: 14px; color: #555; margin-top: auto; word-break: break-word; }
+        .items-grid.refs .item-image { object-fit: cover; height: 260px; }
+        @media (max-width: 768px) { .items-grid { grid-template-columns: 1fr; } }
+        .info-box { background: #f0f0f0; padding: 15px; margin-bottom: 20px; border-left: 4px solid #000; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Projeto de Interiores</h1>
+
+        <div class="info-box">
+            Data: <strong id="data"></strong><br>
+            Localização: Itajubá, MG
+        </div>
+
+        <div class="section">
+            <h2>Preferências Gerais da Casa</h2>
+            <div class="items-grid">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://telhanorte.vtexassets.com/arquivos/ids/1248434-650-650" alt="Porcelanato cinza acetinado" class="item-image">
+                    <div class="item-name">Piso — 1º Pavimento</div>
+                    <div class="item-model">Porcelanato cinza acetinado</div>
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://espacodoacabamento.com.br/media/catalog/category/forro_de_pvc_plasbil_rustico.jpg" alt="Forro de PVC amadeirado" class="item-image">
+                    <div class="item-name">Teto — 1º Pavimento</div>
+                    <div class="item-model">Forro de PVC amadeirado</div>
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://lojaqueroquero.vtexassets.com/arquivos/ids/3208325-800-auto?v=638235616472570000&width=800&height=auto&aspect=true" alt="Piso laminado amadeirado" class="item-image">
+                    <div class="item-name">Piso — 2º Pavimento (Área Íntima)</div>
+                    <div class="item-model">Piso laminado amadeirado</div>
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://www.artesana.com.br/cdn/shop/files/Forro_de_gesso_liso_com_verso_aluminizado_01.jpg?v=1761579734&width=1000" alt="Forro de gesso liso branco" class="item-image">
+                    <div class="item-name">Teto — 2º Pavimento (Área Íntima)</div>
+                    <div class="item-model">Forro de gesso ou PVC (branco ou cinza)</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Sala</h2>
+            <div class="items-grid">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/45/e/1b/-1534075058.jpg" alt="TV TCL 75C755" class="item-image">
+                    <div class="item-name">TV</div>
+                    <div class="item-model">TCL 75C755 (QD Mini LED, 75")</div>
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/51/3f/12/-1707940562.jpg" alt="Aspirador Robô Dreame X50 Ultra" class="item-image">
+                    <div class="item-name">Aspirador Robô</div>
+                    <div class="item-model">Dreame X50 Ultra</div>
+                </div>
+            </div>
+            <h3>Referências de Ambiente</h3>
+            <div class="items-grid refs">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/1c/82/6c/1c826c8404cc2278cc0da0d4afeb3b16.jpg" alt="Referência de sala" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/fb/62/3e/fb623e27b045119f11c33d913b691951.jpg" alt="Referência de sala" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/58/9d/a6/589da6a8d32e47c3fe37534d7760d44f.jpg" alt="Referência de sala" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/83/48/40/834840d3be0185c59c176bdaf8ba4b5a.jpg" alt="Referência de sala" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/bb/10/99/bb10992d08266c152063822e63296ae7.jpg" alt="Referência de sala" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/c3/de/59/c3de5981ec20b4ba064798c86864cd08.jpg" alt="Referência de sala" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/1c/bc/3c/1cbc3ca72fc2436d26916daca47b9c5d.jpg" alt="Referência de escada" class="item-image">
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Suíte Principal</h2>
+            <div class="items-grid">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/45/1e/30/1631473886.jpg" alt="Colchão Emma Original King" class="item-image">
+                    <div class="item-name">Colchão</div>
+                    <div class="item-model">Emma Original King Size (193x203cm)</div>
+                </div>
+            </div>
+            <h3>Referências de Ambiente</h3>
+            <div class="items-grid refs">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/99/dd/68/99dd688019f1cb578ea02fa49dfed473.jpg" alt="Referência de suíte" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/c8/00/94/c80094cd88e0a4e3ebd79fd8293b95b4.jpg" alt="Referência de suíte" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/d7/bf/de/d7bfde685729cf6398725e7a4e8c366d.jpg" alt="Referência de suíte" class="item-image">
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Escritórios</h2>
+            <h3>Escritório 1</h3>
+            <div class="items-grid">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/51/30/15/-1676763108.jpg" alt="Impressora 3D Creality K1 Max" class="item-image">
+                    <div class="item-name">Impressora 3D</div>
+                    <div class="item-model">Creality K1 Max</div>
+                </div>
+            </div>
+            <h3>Escritório 2</h3>
+            <p>A definir com a arquiteta durante o projeto.</p>
+        </div>
+
+        <div class="section">
+            <h2>Cozinha</h2>
+            <div class="items-grid">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/45/1d/37/-1649977869.jpg" alt="Geladeira Brastemp BRO85MK" class="item-image">
+                    <div class="item-name">Geladeira</div>
+                    <div class="item-model">Brastemp BRO85MK 559L</div>
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/51/11/12/-1707725842.jpg" alt="Cooktop Brastemp BDJ77ABBNA" class="item-image">
+                    <div class="item-name">Cooktop</div>
+                    <div class="item-model">Cooktop 4 Bocas Indução Vidro Branco 220V BDJ77ABBNA Brastemp</div>
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/45/10/11/-946045053.jpg" alt="Microondas Eletrolux ME3BC" class="item-image">
+                    <div class="item-name">Microondas</div>
+                    <div class="item-model">Eletrolux ME3BC (de embutir, 34L)</div>
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/45/31/1f/-1158299797.jpg" alt="Forno Eletrolux OE8EW" class="item-image">
+                    <div class="item-name">Forno</div>
+                    <div class="item-model">Eletrolux OE8EW (de embutir, 80L)</div>
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/45/d/38/-1586248899.jpg" alt="Lava Louças Brastemp BLF61AR" class="item-image">
+                    <div class="item-name">Lava Louças</div>
+                    <div class="item-model">Brastemp Inox 15 serviços BLF61AR</div>
+                </div>
+            </div>
+            <h3>Referências de Ambiente</h3>
+            <div class="items-grid refs">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/40/99/19/409919b7caafb71d83ae41348a8c732b.jpg" alt="Referência de cozinha" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/56/61/d6/5661d61d5983b61229b114aaf43f6216.jpg" alt="Referência de cozinha" class="item-image">
+                </div>            </div>
+        </div>
+
+        <div class="section">
+            <h2>Área de Serviço</h2>
+            <h3>Lavanderia</h3>
+            <div class="items-grid">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/45/17/37/-1619536496.jpg" alt="Máquina de Lavar Samsung WF90F" class="item-image">
+                    <div class="item-name">Máquina de Lavar</div>
+                    <div class="item-model">Samsung WF90F</div>
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.zst.com.br/thumbs/51/37/19/-1714275284.jpg" alt="Secadora Samsung DV90F" class="item-image">
+                    <div class="item-name">Secadora de Roupas</div>
+                    <div class="item-model">Samsung DV90F</div>
+                </div>
+            </div>
+            <h3>Dispensa</h3>
+            <p>A definir com a arquiteta durante o projeto.</p>
+        </div>
+
+        <div class="section">
+            <h2>Depósito</h2>
+            <p>A definir com a arquiteta durante o projeto.</p>
+        </div>
+
+        <div class="section">
+            <h2>Área Externa - Área Gourmet</h2>
+            <div class="items-grid">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://www.largrill.com.br/wp-content/uploads/2023/06/produto-5.png" alt="Churrasqueira Largrill Master" class="item-image">
+                    <div class="item-name">Churrasqueira</div>
+                    <div class="item-model">Largrill Master (grill inox)</div>
+                </div>
+            </div>
+            <h3>Referências de Ambiente</h3>
+            <div class="items-grid refs">
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/41/38/86/41388697ef3374d921fc24a943cf77b2.jpg" alt="Referência de área gourmet" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/49/fe/8e/49fe8e39a429ee207574c8ce0f95c1ba.jpg" alt="Referência de área gourmet" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/6b/cd/3f/6bcd3fd2f5087e8d39521675744a251e.jpg" alt="Referência de área externa" class="item-image">
+                </div>
+                <div class="item-card">
+                    <img referrerpolicy="no-referrer" src="https://i.pinimg.com/736x/d7/f0/10/d7f01028f53402f0a1505a9475fe6086.jpg" alt="Referência de área gourmet" class="item-image">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('data').textContent = new Date().toLocaleDateString('pt-BR', {
+            day: '2-digit', month: '2-digit', year: 'numeric'
+        });
+    </script>
+</body>
+</html>
